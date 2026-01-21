@@ -1,12 +1,38 @@
 <!DOCTYPE html>
+<html lang="en-US">
     <head>
         <title>Monthly Planner</title>
         <link rel="stylesheet" href="planner.css">
+        <script src="planner.js"></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
 
     <body>
         <h1><b>MONTHLY PLANNER</b></h1>
-        <h2><b>MONTH: </b><input type="text" placeholder="" /></h2>
+        <h2>   
+            <div class="controls">
+                <label>
+                    Month:
+                    <select div class="month-select" title="Select the Month">
+                        <option>January</option>
+                        <option>February</option>
+                        <option>March</option>
+                        <option>April</option>
+                        <option>May</option>
+                        <option>June</option>
+                        <option>July</option>
+                        <option>August</option>
+                        <option>September</option>
+                        <option>October</option>
+                        <option>November</option>
+                        <option>December</option>
+                    </select>
+                </label>
+            </div>
+        </h2>
+        <br>
+        <hr>
+        <br>
         <table>
             <tr>
                 <th class="sun-header">SUN</th>
@@ -18,49 +44,49 @@
                 <th>SAT</th>
             </tr>
             <tr>
+                <td><div class="date-box"></div></td>
+                <td><div class="date-box"></div></td>
+                <td><div class="date-box"></div></td>
+                <td><div class="date-box"></div></td>
                 <td><div class="date-box">1</div></td>
                 <td><div class="date-box">2</div></td>
                 <td><div class="date-box">3</div></td>
+            </tr>
+            <tr>
                 <td><div class="date-box">4</div></td>
                 <td><div class="date-box">5</div></td>
                 <td><div class="date-box">6</div></td>
                 <td><div class="date-box">7</div></td>
-            </tr>
-            <tr>
                 <td><div class="date-box">8</div></td>
                 <td><div class="date-box">9</div></td>
                 <td><div class="date-box">10</div></td>
+            </tr>
+            <tr>
                 <td><div class="date-box">11</div></td>
                 <td><div class="date-box">12</div></td>
                 <td><div class="date-box">13</div></td>
                 <td><div class="date-box">14</div></td>
-            </tr>
-            <tr>
                 <td><div class="date-box">15</div></td>
                 <td><div class="date-box">16</div></td>
                 <td><div class="date-box">17</div></td>
+            </tr>
+            <tr>
                 <td><div class="date-box">18</div></td>
                 <td><div class="date-box">19</div></td>
                 <td><div class="date-box">20</div></td>
                 <td><div class="date-box">21</div></td>
-            </tr>
-            <tr>
                 <td><div class="date-box">22</div></td>
                 <td><div class="date-box">23</div></td>
                 <td><div class="date-box">24</div></td>
+            </tr>
+            <tr>
                 <td><div class="date-box">25</div></td>
                 <td><div class="date-box">26</div></td>
                 <td><div class="date-box">27</div></td>
                 <td><div class="date-box">28</div></td>
-            </tr>
-            <tr>
                 <td><div class="date-box">29</div></td>
                 <td><div class="date-box">30</div></td>
                 <td><div class="date-box">31</div></td>
-                <td><div class="date-box"></div></td>
-                <td><div class="date-box"></div></td>
-                <td><div class="date-box"></div></td>
-                <td><div class="date-box"></div></td>
             </tr>
         </table>
         </div>

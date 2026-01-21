@@ -1,6 +1,22 @@
 table {
+    background-color: rgba(209, 234, 255, 0.5);
     width: 100%;
     border-collapse: collapse;
+}
+
+body {
+    background-color: rgba(107, 184, 252, 0.603);
+}
+
+.controls {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.month-select {
+    border: 1px solid black;
+    font-size: 16px;
+    padding: 5px;
 }
 
 th {
@@ -25,7 +41,7 @@ td {
     text-align: center;
     font-weight: bold;
     font-size: 12px;
-    background-color: white;
+    background-color: rgb(222, 240, 255);
     display: flex;
     align-items: center;
     justify-content: center;
