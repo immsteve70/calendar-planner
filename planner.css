@@ -1,0 +1,40 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    border: 1px solid black;
+    height: 40px;
+}
+
+td {
+    position: relative;
+    border: 1px solid black;
+    height: 100px;
+    padding: 5px;
+}
+
+.date-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 25px;
+    border: 1px solid black;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.sun-header {
+    color: #ff0000;
+}
